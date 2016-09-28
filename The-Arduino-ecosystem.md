@@ -4,10 +4,10 @@ You will probably need to install some drivers in order to get the board recogni
 In order to be able to upload a program to Arduino you need to select in the IDE...
 
 ...the right board
-![alt text](https://github.com/pratipo/physical_comp/contents_resources/selectboard.png "select the board model")
+![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/selectboard.png "select the board model")
 
 ...the right port
-![alt text](https://github.com/pratipo/physical_comp/contents_resources/selectport.png "select the serial port")
+![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/selectport.png "select the serial port")
 
 In windows you can check the COM... port under "device manager" (administrador de dispositivos).
 In osx the port should be called tty.usb...
@@ -40,7 +40,7 @@ We will use Fritzing for design and documentation.
 
 And also we'll use a **protoboard** for real development.
 The pins of a protoboard are connected in a very peculiar way to let the prototyping work be very quick and easy.
-![alt text](https://github.com/pratipo/physical_comp/contents_resources/proto.gif "select the serial port")
+![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/proto.gif "select the serial port")
 
 Hey! a tupperware is very convenient for transporting prototype circuits :)
 
@@ -49,7 +49,7 @@ Hey! a tupperware is very convenient for transporting prototype circuits :)
 Being introduced to Arduino generally consists in a real demonstration: the blink.
 Blink is, of course, part software and part hardware, you can find the source in the Arduino website blink.
 The code is also included in the examples.
-![alt text](https://github.com/pratipo/physical_comp/contents_resources/loadingblink.png "select the serial port").
+![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/loadingblink.png "select the serial port").
 
 the ecosystem
 
