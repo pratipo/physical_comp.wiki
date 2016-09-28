@@ -1,5 +1,5 @@
 Loop structures are very useful to optimize certain codes or parts of code. Therefore a program can avoid using loop structures only requiring more lines of code... and thus more time and resources to be maintained, modified, etc.
-The syntax of a for loop is explained in the Arduino pages: for loop structure.
+The syntax of a for loop is explained in the Arduino pages: [for loop structure](https://www.arduino.cc/en/Reference/For)
 
 The structure is flexible and can be quite different from the typical one:
 
