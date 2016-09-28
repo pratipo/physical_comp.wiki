@@ -51,7 +51,3 @@ Blink is, of course, part software and part hardware, you can find the source in
 The code is also included in the examples.
 ![alt text](https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/loadingblink.png "select the serial port").
 
-Arduino is part opensource sw, part opensource hw but specially is a community of people, mostly working under the opensource politics.
-
-This means there is an incredible ammount out in the internet ready and happy to help you with your projects. You can for example find them in the arduino forum. As in any forum make sure to read the use instructions (read before you write, etc). the community is so big that you will rarely have to post questions since most of the time such questions will have been posted beforehand.
-Don't miss the [docu](https://vimeo.com/18539129)!
