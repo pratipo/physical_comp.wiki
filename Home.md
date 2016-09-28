@@ -2,14 +2,14 @@ This is the wiki containing the syllabus, contents, resources and the assignment
 
 To create a new page, just edit this one, create a link with the name of the page you want to create, then save this page and click on the link.
 
-#Resources
+## Resources
 [[grading]]
 
 [[syllabus]]
 
 [[material]]
 
-#Physical Computing contents
+## Physical Computing contents
 [[analog vs digital electronics]]
 
 [[the Arduino ecosystem]]
@@ -19,7 +19,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 [[discrete output - digitalWrite()]]
 
 
-Programming basics
+## Programming basics
 * [[loops]]
 
 
