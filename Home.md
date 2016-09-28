@@ -20,7 +20,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 
 Programming basics
-  *[[loops]]
+* [[loops]]
 
 
 ---
