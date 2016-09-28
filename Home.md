@@ -29,5 +29,5 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 ## Assignments 
 
-[[discrete output assignments]]
+1. [[discrete output assignments]]
 
