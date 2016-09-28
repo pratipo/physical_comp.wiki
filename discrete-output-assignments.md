@@ -60,4 +60,4 @@ x...x
 
 _Remember to [comment](http://arduino.cc/en/Reference/Comments) the code_.
 
-Generate a drawing of the circuit (you can use [Fritzing](https://www.google.es/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjoqqq9oLLPAhXOzRoKHTB6D8gQFggcMAA&url=http%3A%2F%2Ffritzing.org%2F&usg=AFQjCNEtgG3nzu9SAOi4CgaEvIzHLvO7MQ&sig2=1-L8tP5WniGnN7hmjOu0IQ&bvm=bv.134052249,d.d2s))
+Generate a drawing of the circuit (you can use [Fritzing](http://fritzing.org))
