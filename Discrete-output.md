@@ -7,4 +7,4 @@ digitalWrite(pin, value)
 * the **pin** where we are adjusting the voltage
 * the **value**, which is binary as we have discussed above. It can be LOW or HIGH, which basically are equivalents for 0 and 1, or FALSE and TRUE. 
 
-The most basic example is the _blink_ program.
+The most basic example is the [blink](https://www.arduino.cc/en/Tutorial/Blink) program.
