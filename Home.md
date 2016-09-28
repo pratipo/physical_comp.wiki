@@ -16,8 +16,9 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 [[Getting started with Arduino]] - the IDE
 
-[[Discrete output]] - digitalWrite()
-
+[[Output]]
+* [[Discrete output]] - digitalWrite()
+* Continuous output 
 
 ## Programming basics
 * [[Variables]]
