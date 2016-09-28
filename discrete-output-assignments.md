@@ -1,6 +1,7 @@
 These are some light patterns that you can try to program. You can try **first without loops** and **then refactor the code: make it more efficient and maintainable by using loops**.
 
 Read the patterns as...
+
 ```x```led is on
 
 ```.```led is off
