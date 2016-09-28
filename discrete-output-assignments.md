@@ -5,6 +5,7 @@ Read the patterns as...
 * ```.```led is off
 * ```each row```the sequential state (give it a 1000 milliseconds delay)
 
+#### Patterns
 * “rolling led” (4 leds, 4 states)
 ```
 x...
