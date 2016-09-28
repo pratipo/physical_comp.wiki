@@ -3,20 +3,20 @@ This is the wiki containing the syllabus, contents, resources and the assignment
 To create a new page, just edit this one, create a link with the name of the page you want to create, then save this page and click on the link.
 
 ## Resources
-[[grading]]
+[[Grading]]
 
-[[syllabus]]
+[[Syllabus]]
 
-[[material]]
+[[Material]]
 
 ## Physical Computing contents
-[[analog vs digital electronics]]
+[[Analog vs digital electronics]]
 
-[[the Arduino ecosystem]]
+[[The Arduino ecosystem]]
 
-[[getting started with Arduino - the IDE]]
+[[Getting started with Arduino]] - the IDE
 
-[[discrete output - digitalWrite()]]
+[[Discrete output]] - digitalWrite()
 
 
 ## Programming basics
