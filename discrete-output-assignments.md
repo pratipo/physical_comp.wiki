@@ -23,6 +23,7 @@ x...
 ..x.
 .x..
 ```
+
 * “negative rolling led” (4 leds, 4 states)
 ```
 .xxx
@@ -30,12 +31,14 @@ x.xx
 x..x
 xxx.
 ```
+
 * “vu meter” (4 leds, 4 states)
 ```
 x...
 xx..
 xxx.
 xxxx
+```
 
 * "v" (6 leds, 4 states)
 ```
@@ -44,6 +47,7 @@ x....x
 .x..x.
 ..xx..
 ```
+
 * "negative v" (6 leds, 4 states)
 ```
 xxxxx
