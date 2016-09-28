@@ -4,10 +4,10 @@ You will probably need to install some drivers in order to get the board recogni
 In order to be able to upload a program to Arduino you need to select in the IDE...
 
 ...the right board
-![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/selectboard.png "select the board model")
+![alt text](https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/selectboard.png "select the board model")
 
 ...the right port
-![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/selectport.png "select the serial port")
+![alt text](https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/selectport.png "select the serial port")
 
 In windows you can check the COM... port under "device manager" (administrador de dispositivos).
 In osx the port should be called tty.usb...
@@ -16,7 +16,7 @@ In osx the port should be called tty.usb...
 Arduino takes shape in many different boards, oriented to different purposes, costs, projects, easy-of-use, etc
 the Lilypad board for example is used for wearables/e-textiles.
 
-Arduino clones are exact replicas or derivatives with different names… …like paper duino(external link) this is possible because Arduino is open hardware and open software, which means its design and sources are free for reproduction, modification, use, and so on.
+Arduino clones are exact replicas or derivatives with different names… …like paper-duino(external link) this is possible because Arduino is open hardware and open software, which means its design and sources are free for reproduction, modification, use, and so on.
 
 A micro-controller is a sort of computer: it has some memory and can run a program (do basic operations like comparing and addition)
 The Arduino board is a sort of an interface to its micro-controller (the chip in the middle of the board) pins (programmable physical connectors)
@@ -33,14 +33,14 @@ Some pins are fixed voltage connectors used to build circuits, mainly:
 Other pins voltage (in relation to ground, or GND) can be set or read in time. To do so we use a c program.
 
 ### Circuits
-The whole point of arduino is to build reactive/interactive circuits around the micro-controller we have an IDE that allow us easily program it, and a board to interface easily its pins.
+The whole point of Arduino is to build reactive/interactive circuits around the micro-controller we have an IDE that allow us easily program it, and a board to interface easily its pins.
 
 But we will most often need some support to build our prototype circuits.
 We will use Fritzing for design and documentation.
 
 And also we'll use a **protoboard** for real development.
 The pins of a protoboard are connected in a very peculiar way to let the prototyping work be very quick and easy.
-![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/proto.gif "select the serial port")
+![alt text](https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/proto.gif "select the serial port")
 
 Hey! a tupperware is very convenient for transporting prototype circuits :)
 
@@ -49,7 +49,7 @@ Hey! a tupperware is very convenient for transporting prototype circuits :)
 Being introduced to Arduino generally consists in a real demonstration: the blink.
 Blink is, of course, part software and part hardware, you can find the source in the Arduino website blink.
 The code is also included in the examples.
-![alt text](https://github.com/pratipo/physical_comp/tree/master/contents_resources/loadingblink.png "select the serial port").
+![alt text](https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/loadingblink.png "select the serial port").
 
 the ecosystem
 
