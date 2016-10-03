@@ -20,11 +20,6 @@ To create a new page, just edit this one, create a link with the name of the pag
 * [[Discrete output]] - digitalWrite()
 * [[Continuous output]] - analogWrite()
 
-## Programming basics
-* [[Variables]]
-* [[Arrays]]
-* [[Loop Statements]]
-
 [[Input]]
 * [[Discrete input]] - digitalRead()
 * [[Continuous input]] - analogRead()
@@ -33,6 +28,12 @@ To create a new page, just edit this one, create a link with the name of the pag
 * [[Serial]]
 * i2c
 * spi
+
+## Programming basics
+* [[Variables]]
+* [[Arrays]]
+* [[Loop Statements]]
+* [Function declarations](https://www.arduino.cc/en/Reference/FunctionDeclaration)
 
 ---
 
