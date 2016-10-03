@@ -8,6 +8,7 @@ Before using the serial communication we need to initialize it. This is done, in
 Serial.begin(9600);  // prepare serial communication at 9600 bauds, transmission speed
 ```
 
+## Serial output
 Afterwards, either in the set-up or loop functions, you can use the following code to send data to the console through the sub-serial port/cable.
 
 ```c
