@@ -18,7 +18,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 [[Output]]
 * [[Discrete output]] - digitalWrite()
-* [[Continuous output]] 
+* [[Continuous output]] - analogWrite()
 
 ## Programming basics
 * [[Variables]]
