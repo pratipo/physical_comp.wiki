@@ -22,12 +22,22 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 ## Programming basics
 * [[Variables]]
+* [[Arrays]]
 * [[Loop Statements]]
 
+[[Input]]
+* [[Discrete input]] - digitalRead()
+* [[Continuous input]] - analogRead()
+
+[[Interplatform data exchange]]
+* [[Serial]]
+* i2c
+* spi
 
 ---
 
 ## Assignments 
 
 1. [[discrete output assignments]]
+2. 
 
