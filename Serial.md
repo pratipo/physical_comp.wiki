@@ -16,11 +16,10 @@ Serial.println("world!"); // send some data, and return (jump to next line)
 ```
 
 To open the console click on the lens icon.
-![alt text] https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/arduino_console.png "click to open the console!")
+![alt text(https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/arduino_console.png "click to open the console!")
 
 ... and then set the baudrate to match your code (we set it to 9600, enough for printing some checkpoints...)
-![alt text]
-(https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/baudrate.png "click to open the console!")
+![alt text](https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/baudrate.png "click to open the console!")
 
 The serial communication can be used to keep track of the deployment of the code, its real-time working during runtime:
 * variable value
