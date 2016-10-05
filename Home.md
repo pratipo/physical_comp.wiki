@@ -41,5 +41,5 @@ To create a new page, just edit this one, create a link with the name of the pag
 ## Assignments 
 
 1. [[discrete output assignments]]
-2. 
+2. [[discrete input assignments]]
 
