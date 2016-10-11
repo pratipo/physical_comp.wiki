@@ -31,7 +31,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 ## Programming basics
 * [[Variables]]
-* [[Arrays]]
+* [Arrays](https://www.arduino.cc/en/Reference/Array)
 * [[Loop Statements]]
 * [Function declarations](https://www.arduino.cc/en/Reference/FunctionDeclaration)
 * [[Conditional Statements]]
