@@ -30,7 +30,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 * spi
 
 ## Programming basics
-* [[Variables]]
+* [[Variables]] && [Scope!](https://www.arduino.cc/en/Reference/Scope)
 * [Arrays](https://www.arduino.cc/en/Reference/Array)
 * [[Loop Statements]]
 * [Function declarations](https://www.arduino.cc/en/Reference/FunctionDeclaration)
