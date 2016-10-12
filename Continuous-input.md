@@ -13,7 +13,7 @@ As in _digitalRead()_, the function returns:
 ### Hardware & Pins!!!
 Again the voltages should range from 0V to 5V. Not above 5V because the Arduino would get damaged!  So, 0V is mapped to 0, 5V to 1023, 2.5V to 512 and so on and so forth. This feature of the Atmega micro-controller is **only available at some pins**! Only the pins called **A0, A1, A2, A3,...** can be used to read a continuous voltage (between 0V-5V and with a 10bit resolution).
 
-#Sensors
+### Sensors
 The most common of passive sensors used with this feature are **variable resistors**. Their resistance varies according to some (more or less) isolated environment variable: for example temperature. Examples include:
 * Thermistors, for reading the temperature
 * Ldr, for reading light intensity
