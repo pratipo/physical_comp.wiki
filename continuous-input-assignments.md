@@ -7,3 +7,9 @@ Build and program the following systems
 * Control the number of leds that are ON using a thermistor/ldr/pot: build a vue-meter.
 * ... and use a push button to reverse its direction.
 * ... add other features.
+
+_Remember to [comment](http://arduino.cc/en/Reference/Comments) the code_.
+
+Generate a drawing of the circuit (you can use [Fritzing](http://fritzing.org))
+
+Upload your codes to github -using github desktop- and send me the link if you want me to have a look/you have questions. You can use the wiki, but keep it tight.
