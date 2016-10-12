@@ -23,6 +23,12 @@ To create a new page, just edit this one, create a link with the name of the pag
 [[Input]]
 * [[Discrete input]] - digitalRead()
 * [[Continuous input]] - analogRead()
+* Debouncing
+* one button interaction
+
+Async: programming multitasking
+* Millis() & async timmers
+* Hardware interrupts
 
 [[Interplatform data exchange]]
 * [[Serial]]
