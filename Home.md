@@ -49,3 +49,11 @@ Async: programming multitasking
 1. [[discrete output assignments]]
 2. [[discrete input assignments]]
 3. [[continuous input assignments]]
+
+---
+
+## 2016 Projects
+
+1. [carla+hans+margalida](https://github.com/carlaespino/arduino-project/)
+2. [Nasim+Xavier+Natàlia](https://github.com/nataliacatalan/Arduino-Project/)
+3. [Xavier+Oriol+Mario](https://github.com/Casas96/projecteArduino/)
