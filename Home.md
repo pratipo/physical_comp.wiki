@@ -23,11 +23,11 @@ To create a new page, just edit this one, create a link with the name of the pag
 [[Input]]
 * [[Discrete input]] - digitalRead()
 * [[Continuous input]] - analogRead()
-* Debouncing
-* one button interaction
+* [[Debouncing]]
+* [[One button interaction]]
 
 Async: programming multitasking
-* Millis() & async timmers
+* [Millis()](https://www.arduino.cc/en/Reference/Millis) & [async timmers](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay)
 * Hardware interrupts
 
 [[Interplatform data exchange]]
