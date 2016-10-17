@@ -57,7 +57,7 @@ Async: programming multitasking
 1. [carla+hans+margalida](https://github.com/carlaespino/arduino-project/)
 2. [Nasim+Xavier+Natàlia](https://github.com/nataliacatalan/Arduino-Project/)
 3. [Xavier+Oriol+Mario](https://github.com/Casas96/projecteArduino/)
-4. [Gerard+Jesús+Ricard](https://github.com/rserarols/Arduino/wiki/Description)
-5.
-6.
-7.
+4. [Gerard+Jesús+Ricard](https://github.com/rserarols/Arduino/)
+5. x
+6. y
+7. z
