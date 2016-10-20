@@ -12,4 +12,4 @@ abscissa axis: time
 (hint: using what we have seen in class! forget about if-elses and so on)
 4. Imagine and code other patterns using "analog" values (pwm).
 5. Use analog values and random to simulate a candle (any number rather than being designed to have a specific value can be designed to have a specific range of values; read carefully the random reference)
-6. Turn this patterns into a interactive system which reacts to discrete and continuous input devices (buttons, pots, etc)
+6. Turn this patterns into a interactive systems which react to discrete and continuous input devices (buttons, pots, etc)
