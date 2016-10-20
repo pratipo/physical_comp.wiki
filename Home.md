@@ -49,6 +49,8 @@ Async: programming multitasking
 1. [[discrete output assignments]]
 2. [[discrete input assignments]]
 3. [[continuous input assignments]]
+4. [[continuous output assignments]]
+5. [[edge detection]]
 
 ---
 
