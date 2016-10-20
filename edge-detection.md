@@ -1,0 +1,3 @@
+1. using two color leds and a pot, build a small system that light one color whenever the pot is being turned left and another color when it's turned right
+2. mix debouncing and edge detection to be able to count button presses and button releases
+3. .. and use a second button to print out the ammount of presses and releases since the arduino was started: only when it gets released, those numbers will be printed
