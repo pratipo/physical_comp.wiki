@@ -1,5 +1,8 @@
-led patterns 2: advanced loop exercises
-
+###led patterns 2: advanced loop exercises
+```
+ordinate axis: led brightness
+abscissa axis: time
+```
 1. Try fade in/out/in-out in the discrete patterns.
 2. Try to interlace them... for example, the simple knight-rider (4 leds, in the figure, 4 colors) could be something like...
 ![alt text](https://raw.githubusercontent.com/pratipo/physical_comp/master/contents_resources/analog_knight.png "advanced fadeout")
