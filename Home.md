@@ -27,7 +27,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 * [One button interaction](https://www.arduino.cc/en/Tutorial/StateChangeDetection)
 
 Async: programming multitasking
-* [Millis()](https://www.arduino.cc/en/Reference/Millis) & [async timmers](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay)
+* [millis()](https://www.arduino.cc/en/Reference/Millis) & [async timmers](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay) & [[periodic tasks]]
 * Hardware interrupts
 
 [[Interplatform data exchange]]
