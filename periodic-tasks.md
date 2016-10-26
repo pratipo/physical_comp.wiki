@@ -8,3 +8,18 @@ if (millis()%1000 == 0){
 }
 ...
 ```
+
+```c
+boolean state = 0;
+
+// blink with millis() and modulo
+void setup(){
+}
+
+void loop(){
+ if (millis()%1000 == 0){
+   state = !state;
+   digitalWrite(13, state);
+ }
+}
+```
