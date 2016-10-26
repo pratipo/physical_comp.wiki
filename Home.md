@@ -55,15 +55,16 @@ Async: programming multitasking
 ---
 
 ## 2016 Projects
-```diff
-WIKI OF
-```
-1. [Carla+Hans+Margalida](https://github.com/carlaespino/arduino-project/) 
- THE WEEK! 
 
-2. [Nasim+Xavier+Natàlia](https://github.com/nataliacatalan/Arduino-Project/)
-3. [Xavier+Oriol+Mario](https://github.com/Casas96/projecteArduino/)
-4. [Gerard+Jesús+Ricard](https://github.com/rserarols/Arduino/)
-5. [Anna+Victor+Helena](https://github.com/victorbetriu/arduinoproject/)
-6. y
-7. z
+```diff
++WIKI OF THE WEEK! 
+```
+ * [Carla+Hans+Margalida](https://github.com/carlaespino/arduino-project/) 
+
+
+ * [Nasim+Xavier+Natàlia](https://github.com/nataliacatalan/Arduino-Project/)
+ * [Xavier+Oriol+Mario](https://github.com/Casas96/projecteArduino/)
+ * [Gerard+Jesús+Ricard](https://github.com/rserarols/Arduino/)
+ * [Anna+Victor+Helena](https://github.com/victorbetriu/arduinoproject/)
+ * y
+ * z
