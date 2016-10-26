@@ -58,7 +58,7 @@ Async: programming multitasking
 
 1. [Carla+Hans+Margalida](https://github.com/carlaespino/arduino-project/) 
 ```diff
- + WIKI OF THE WEEK! 
++ WIKI OF THE WEEK! 
 ```
 2. [Nasim+Xavier+Natàlia](https://github.com/nataliacatalan/Arduino-Project/)
 3. [Xavier+Oriol+Mario](https://github.com/Casas96/projecteArduino/)
