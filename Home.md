@@ -51,17 +51,13 @@ Async: programming multitasking
 3. [[continuous input assignments]]
 4. [[continuous output assignments]]
 5. [[edge detection]]
+7. [[async programming tasks]]
 
 ---
 
 ## 2016 Projects
 
-```diff
-+WIKI OF THE WEEK! 
-```
- * [Carla+Hans+Margalida](https://github.com/carlaespino/arduino-project/) 
-
-.
+ * [Carla+Hans+Margalida](https://github.com/carlaespino/arduino-project/)  __PRETTY NICE!__
  * [Nasim+Xavier+Natàlia](https://github.com/nataliacatalan/Arduino-Project/)
  * [Xavier+Oriol+Mario](https://github.com/Casas96/projecteArduino/)
  * [Gerard+Jesús+Ricard](https://github.com/rserarols/Arduino/)
