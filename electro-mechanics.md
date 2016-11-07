@@ -1,0 +1,4 @@
+```
+Devices which carry out electrical operations by using moving parts are known as electromechanical. Strictly speaking, a manually operated switch is an electromechanical component, but the term is usually understood to refer to devices which involve an electrical signal to create mechanical movement, or mechanical movement to create an electric signal. Often involving electromagnetic principles such as in relays, which allow a voltage or current to control other, usually isolated circuit voltage or current by mechanically switching sets of contacts, and solenoids, by which a voltage can actuate a moving linkage as in solenoid valves
+```
+[Wikipedia](https://en.wikipedia.org/wiki/Electromechanics)
