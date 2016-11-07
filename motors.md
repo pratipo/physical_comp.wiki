@@ -1,7 +1,8 @@
 Electric motors can be classified according to the kind of current they are designed for. We will only cover DC motors.
 
 ###Brushed motors
-The simplest of all the motors 
+An internal commutation mechanism ensures polarity switching in the coil and thus perpetual rebellion: movement. 
+![motor](https://upload.wikimedia.org/wikipedia/commons/7/73/Ejs_Open_Source_Direct_Current_Electrical_Motor_Model_Java_Applet_%28_DC_Motor_%29_80_degree_split_ring.gif)
 
 ####Drivers
 
