@@ -35,6 +35,8 @@ Async: programming multitasking
 * i2c
 * spi
 
+---
+
 [[power(ing)]]
 
 [[control theory]]
@@ -48,6 +50,12 @@ Async: programming multitasking
 [[output multiplexing]]
 
 [[displays]]
+
+---
+
+[[pcb prototyping]]
+
+---
 
 ## Programming basics
 * [[Variables]] && [Scope!](https://www.arduino.cc/en/Reference/Scope)
