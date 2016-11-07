@@ -35,6 +35,16 @@ Async: programming multitasking
 * i2c
 * spi
 
+[[power(ing)]]
+
+[[electro-mechanics]] 
+* [[closed-loop control]]
+* [[solenoids]]
+* [[motors]]
+
+* output multiplexing
+* displays
+
 ## Programming basics
 * [[Variables]] && [Scope!](https://www.arduino.cc/en/Reference/Scope)
 * [Arrays](https://www.arduino.cc/en/Reference/Array)
@@ -57,7 +67,7 @@ Async: programming multitasking
 
 ## 2016 Projects
 
- * [Carla+Hans+Margalida](https://github.com/carlaespino/arduino-project/)  __PRETTY NICE!__
+ * [Carla+Hans+Margalida](https://github.com/carlaespino/arduino-project/)
  * [Nasim+Xavier+Natàlia](https://github.com/nataliacatalan/Arduino-Project/)
  * [Xavier+Oriol+Mario](https://github.com/Casas96/projecteArduino/)
  * [Gerard+Jesús+Ricard](https://github.com/rserarols/Arduino/)
