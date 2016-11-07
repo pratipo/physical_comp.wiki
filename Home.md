@@ -35,10 +35,14 @@ Async: programming multitasking
 * i2c
 * spi
 
+
 [[power(ing)]]
 
+[[control theory]]
+ * [[open loop]]
+ * [[closed loop]]
+
 [[electro-mechanics]] 
-* [[closed-loop control]]
 * [[solenoids]]
 * [[motors]]
 
