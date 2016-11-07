@@ -15,7 +15,7 @@ If direction switching is needed an h-bridge configuration is a common solution.
 
 ![h-bridge](http://blog.solutions-cubed.com/wp-content/uploads/2012/06/h-bridge_thumb.png)
 
-Probably the most popular h-bridge chip is the L293.
+Probably the most popular h-bridge chip is the [L293](https://cdn-shop.adafruit.com/datasheets/l293d.pdf).
 
 ![L293](http://1.bp.blogspot.com/-8CcHWDFdjGA/Vrth86HIT7I/AAAAAAAABzY/GHh4INCmycU/s1600/P3.png)
  
