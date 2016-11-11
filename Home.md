@@ -81,3 +81,4 @@ Async: programming multitasking
  * [Gerard+Jesús+Ricard](https://github.com/rserarols/Arduino/)
  * [Anna+Victor+Helena](https://github.com/victorbetriu/arduinoproject/)
  * [Julia+Mariona+Daniel](https://github.com/JuliaElizabethLittle/peeMarksmanship)
+ * [Berta+Valentina+Carles](https://github.com/croman07/ARDUINO-PROJECT)
