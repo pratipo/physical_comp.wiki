@@ -75,6 +75,11 @@ Async: programming multitasking
 ## 2017 Projects
  * [Alba+Quim](https://github.com/Albi11/Project-arduino/wiki)
  * [Joel+Judith](https://github.com/joelbenetti/arduino-elisava/wiki)
+ * [Yemanja y Marc](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Requested-Material)
+ * [Claudia+Uxue](
+https://github.com/uxsanchez/Arduino/wiki/Claudia's-and-Uxue's-home)
+ * [Sandro+Claudia](https://github.com/claudiasimongarcia/Arduino-Project/wiki)
+
 
 ## 2016 Projects
 
